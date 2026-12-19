@@ -4,6 +4,7 @@
 Computer Science student focused on backend development and infrastructure. Hands-on experience with Python/Django, Linux, networking, and security. Results-driven, with a fast learning curve on new tools and stacks. Years of competitive team sports (football) built my ability to make quick decisions under pressure and work effectively in teams. Seeking a remote Junior Backend / DevOps role or internship where I can deliver real value and keep growing on the job.
 
 - 💼 Network & Security Engineer @ Algorithm Sazan Eram Company, Shiraz (March 2024 - February 2026)
+- 🌐 Tarahan Algorithm Riz Rayaneh Novin — Mashhad Telecommunications and Imam Reza Hospital (network department)
 - 🎓 B.Sc. Computer Engineering, Shiraz University of Technology (2023 - Present)
 - 🌍 English: Upper Intermediate
 
